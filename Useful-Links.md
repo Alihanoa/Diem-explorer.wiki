@@ -1,0 +1,22 @@
+**General**
+* Issues in the old git-repository: https://github.com/internet-sicherheit/diem-explorer/issues
+* Jira Kanban board: https://blockchain-explorer.atlassian.net/jira/software/projects/BE/boards/1
+* Recorded git-tutorial: https://w-hs.sciebo.de/s/mUtE6l40YDV5O1S
+
+**Diem JSON-RPC with documentation:**
+* https://github.com/diem/diem/tree/master/json-rpc
+
+**Diem Developers:**
+* https://developers.diem.com/main
+
+**Diem Developers Tutorials:**
+* My first transaction: https://developers.diem.com/main/docs/tutorial-my-first-transaction
+* Query the blockchain: https://developers.diem.com/main/docs/tutorial-query-the-blockchain
+* Configure and run a public FullNode: https://developers.diem.com/main/docs/configure-run-public-fullnode
+* Run a local test validator network: https://developers.diem.com/main/docs/tutorial-run-local-validator-nw
+* My first client: https://developers.diem.com/main/docs/tutorial-my-first-client
+
+**Other Diem-Explorer:**
+* https://diemexplorer.com/testnet
+* https://indiem.info/
+* https://diemscan.io/
