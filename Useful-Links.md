@@ -4,7 +4,7 @@
 * Recorded git-tutorial: https://w-hs.sciebo.de/s/mUtE6l40YDV5O1S
 
 **Diem JSON-RPC with documentation:**
-* https://github.com/diem/diem/tree/master/json-rpc
+* https://github.com/diem/diem/tree/main/json-rpc
 
 **Diem Developers:**
 * https://developers.diem.com/main
