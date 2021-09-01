@@ -9,6 +9,9 @@
 **Diem Developers:**
 * https://developers.diem.com/main
 
+**Docker and WSL 2:**
+* Installation Docker Desktop WSL 2 backend: https://docs.docker.com/desktop/windows/wsl/
+
 **Diem Developers Tutorials:**
 * My first transaction: https://developers.diem.com/main/docs/tutorial-my-first-transaction
 * Query the blockchain: https://developers.diem.com/main/docs/tutorial-query-the-blockchain
