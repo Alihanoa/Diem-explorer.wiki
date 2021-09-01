@@ -23,3 +23,4 @@
 * https://diemexplorer.com/testnet
 * https://indiem.info/
 * https://diemscan.io/
+* https://blockexplorer.bloxberg.org/txs
