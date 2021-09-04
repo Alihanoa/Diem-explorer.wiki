@@ -23,4 +23,6 @@
 * https://diemexplorer.com/testnet
 * https://indiem.info/
 * https://diemscan.io/
+
+**Other cryptocurrency-explorer:**
 * https://blockexplorer.bloxberg.org/txs
