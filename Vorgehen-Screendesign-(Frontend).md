@@ -2,7 +2,7 @@
 1.	Markt-/Konkurrenzanalyse: Positive und negative Aspekte von untersuchten Websites festhalten im Bezug auf Visualität, Ausrichtung (Betonung), Inhalte, Stil (Anrede etc.), Positionierung (Stärken/Qualitäten im Vergleich zum Wettbewerb)
 2.	Festlegung der Inhalte und Navigationsstruktur
 3.	Gespräche mit Stakeholdern (Marius, Dominik)
-4.	Zielgruppendefinition erstellen (Personas etc. erstellen) 
+4.	Zielgruppendefinition und -analyse erstellen (Personas etc.) 
 ### Phase 2: Kreativ – Lösungsansätze/Ideen sammeln, Ideen visualisieren (jeweils nur für Mainpage und eine Subpage), jedoch noch nicht bewerten
 1.	Scribbles/Wireframes/erste Entwürfe in Figma etc. erstellen
 ### Phase 3: Kreativ-analytisch – Auswahl der Lösung
