@@ -27,3 +27,8 @@
 
 **Other cryptocurrency-explorer:**
 * https://blockexplorer.bloxberg.org/txs
+
+**Frameworks in use**
+* https://spring.io/
+* https://reactjs.org/
+* https://www.chartjs.org/
