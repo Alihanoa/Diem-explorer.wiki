@@ -14,11 +14,11 @@
 * Installation Docker Desktop WSL 2 backend: https://docs.docker.com/desktop/windows/wsl/
 
 **Diem Developers Tutorials:**
-* My first transaction: https://developers.diem.com/main/docs/tutorial-my-first-transaction
-* Query the blockchain: https://developers.diem.com/main/docs/tutorial-query-the-blockchain
-* Configure and run a public FullNode: https://developers.diem.com/main/docs/configure-run-public-fullnode
-* Run a local test validator network: https://developers.diem.com/main/docs/tutorial-run-local-validator-nw
-* My first client: https://developers.diem.com/main/docs/tutorial-my-first-client
+* My first transaction: https://developers.diem.com/docs/tutorials/tutorial-my-first-transaction
+* Query the blockchain: https://developers.diem.com/docs/tutorials/tutorial-query-the-blockchain
+* Configure and run a public FullNode: https://developers.diem.com/docs/tutorials/configure-run-public-fullnode
+* Run a local test validator network: https://developers.diem.com/docs/tutorials/tutorial-run-local-validator-nw
+* My first client: https://developers.diem.com/docs/tutorials/tutorial-my-first-client
 
 **Other Diem-Explorer:**
 * https://diemexplorer.com/testnet
